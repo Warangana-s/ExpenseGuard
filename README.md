@@ -79,3 +79,34 @@ flutter run
 - **Workflow coordination:** ExpenseGuard.Api is the source of truth for claims and purchase requests. LangGraph agents return advisory policy/fraud results only.
 - **Budget tracking:** Department budget caps, reservations, utilization, and fiscal periods live in the API.
 - **Human approval:** Managers, department heads, and finance review queued work in the React dashboard.
+
+- ---
+
+## Individual Contribution
+
+**Developer:** Warangana Sathmini  
+**Student Registration Number:** IT24102615  
+**University:** Sri Lanka Institute of Information Technology (SLIIT)  
+**GitHub:** [Warangana-s](https://github.com/Warangana-s)
+
+### My Responsibilities – Policy Compliance Module
+
+I was responsible for developing the Policy Compliance module of ExpenseGuard, contributing across the backend, web application, mobile application and project documentation.
+
+My contributions included:
+
+- **Backend Development:** Implementing backend functionality related to expense policy compliance and integrating policy-related operations with the application.
+- **React Web Application:** Developing frontend components and functionality for the Policy Compliance module within the finance management dashboard.
+- **Flutter Mobile Application:** Implementing mobile application functionality related to the Policy Compliance module.
+- **Integration:** Working on the integration of policy compliance functionality across the backend, web and mobile applications.
+- **Documentation:** Preparing and maintaining technical documentation related to my assigned module.
+
+### Technologies Used
+
+C#, ASP.NET Core, JavaScript, React, Dart, Flutter, Python, LangGraph and PostgreSQL.
+
+### Project Information
+
+ExpenseGuard was developed as a collaborative university project. This repository is my personal portfolio copy of the project, showcasing my individual contributions while retaining the original project structure and commit history.
+
+**Original Project:** [ExpenseGuard]https://github.com/IT24103356/ExpenseGuard.git
